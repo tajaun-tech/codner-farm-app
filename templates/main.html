@@ -250,7 +250,7 @@
             {% if data %}
                 <div class="results">
                     {% for row in data %}
-                        <p class="result-row">{{row.date}} - {{row.eggs}} - {{row.flats}} - {{row.section}} - {{row.feeding}} - {{row.deaths}}</p>
+                        <p class="result-row">date: {{row.date}} - eggs: {{row.eggs}} - flats: {{row.flats}} - section: {{row.section}} - feeding: {{row.feeding}} - deaths: {{row.deaths}}</p>
                     {% endfor %}
                 </div>
             {% elif message %}
