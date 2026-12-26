@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codner farm</title>
+    <style>
+        :root {
+            color-scheme: light;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            padding: 32px 16px;
+            background: linear-gradient(135deg, #2d1457, #6d28d9);
+            font-family: Arial, sans-serif;
+        }
+
+        .container2 {
+            width: min(420px, 100%);
+            padding: 32px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 18px;
+            background: #faf5ff;
+            box-shadow: 0 20px 50px rgba(30, 10, 60, 0.35);
+        }
+
+        h1 {
+            margin: 0 0 24px;
+            color: #581c87;
+            text-align: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        input,
+        button {
+            width: 100%;
+            min-height: 44px;
+            border-radius: 8px;
+            font: inherit;
+        }
+
+        input {
+            border: 1px solid #c4b5fd;
+            padding: 10px 12px;
+            background: #fff;
+            color: #1f2937;
+        }
+
+        input:focus {
+            outline: 3px solid rgba(139, 92, 246, 0.25);
+            border-color: #7c3aed;
+        }
+
+        button {
+            border: 0;
+            background: #7c3aed;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #6d28d9;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                align-items: start;
+                padding: 20px 12px;
+            }
+
+            .container2 {
+                padding: 24px 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+                overflow-wrap: anywhere;
+            }
+
+            input,
+            button {
+                width: 100%;
+                min-width: 0;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 380px) {
+            body {
+                padding: 12px 8px;
+            }
+
+            .container2 {
+                padding: 20px 16px;
+                border-radius: 14px;
+            }
+
+            h1 {
+                margin-bottom: 20px;
+                font-size: 21px;
+            }
+
+            form {
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container2">
+        <h1>Aunty Camille</h1>
+
+        <form action="/aunty_egg" method="post">
+          <input type="number" name="eggs" placeholder="enter the number of eggs" required>
+          <input type="text" name="flats" placeholder="enter th number of flats" required>
+          <input type="text" name="section" placeholder="name the section" required>
+          <input type="text" name="feeding" placeholder="how much feed for the day" required>
+          <input type="text" name="deaths" placeholder="deaths" required>
+          <input type="date" name="date" placeholder="enter the data" required>
+
+          <button type="submit">Submit</button>
+        </form> 
+
+
+    </div>
+    
+</body>
+</html>
