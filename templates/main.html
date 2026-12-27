@@ -230,9 +230,9 @@
                 <input type="date" name="daddy" placeholder="search by date" required>
                 <button type="submit">Search</button>
             </form>
-            {% if data %}
+            {% if search %}
                 <div class="results">
-                    {% for row in data %}
+                    {% for row in search %}
                         <p class="result-row"> date: {{row.date}} - eggs: {{row.eggs}} - flats: {{row.flats}} - section: {{row.section}} - feeding: {{row.feeding}} - deaths: {{row.deaths}}</p>
                     {% endfor %}
                 </div>

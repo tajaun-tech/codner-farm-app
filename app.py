@@ -161,18 +161,18 @@ def login():
 
 @app.route('/search_daddy', methods=['post'])
 def search_daddy():
-     data = request.form['daddy']
+     search = request.form['daddy']
 
      conn = init_db()
      tables()
      cur = conn.cursor()
 
-     cur.execute("SELECT * FROM daddy WHERE date=?", (data,))
-     data = cur.fetchall()
+     cur.execute("SELECT * FROM daddy WHERE date=?", (search,))
+     search = cur.fetchall()
      conn.close()
 
      message= "nothing found"
-     return render_template('main.html', data=data, message=message)
+     return render_template('main.html', search=search, message=message)
 
 @app.route('/search_aunty', methods=['post'])
 def search_aunty():
